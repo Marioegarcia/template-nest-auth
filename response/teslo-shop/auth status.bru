@@ -1,0 +1,19 @@
+meta {
+  name: auth status
+  type: http
+  seq: 15
+}
+
+get {
+  url: {{url}}/auth/check-status
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjBhOTEwODBlLTlhODEtNGQyMy04Y2Q5LTBmZTZiNDUyNTZmMyIsImlhdCI6MTc2MjIyNjgwNCwiZXhwIjoxNzYyMjM0MDA0fQ.e-hRO8tt5hsnEw7Mfj3INLJYiB23LkJxz4phqkB06o4
+}
+
+body:multipart-form {
+  file: @file(/Volumes/Externo-SSD/Descargas/Diseño sin título (2).png)
+}

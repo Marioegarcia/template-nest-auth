@@ -1,0 +1,18 @@
+meta {
+  name: update product
+  type: http
+  seq: 7
+}
+
+patch {
+  url: {{url}}/products/664bbdb1-36cb-4ded-9ed3-89d44295ce13
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "price":10.99,
+    "images": ["https://image1.jpg"]
+  }
+}

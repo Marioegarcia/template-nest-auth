@@ -1,0 +1,15 @@
+meta {
+  name: upload file
+  type: http
+  seq: 9
+}
+
+post {
+  url: {{url}}/files/product
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  file: @file(/Volumes/Externo-SSD/Descargas/Diseño sin título (2).png)
+}

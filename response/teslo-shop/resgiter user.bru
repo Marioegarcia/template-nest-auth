@@ -1,0 +1,23 @@
+meta {
+  name: resgiter user
+  type: http
+  seq: 11
+}
+
+post {
+  url: {{url}}/auth/register
+  body: json
+  auth: inherit
+}
+
+body:json {
+  {
+    "email":"mario@gmail.com",
+    "password":"1992",
+    "fullName":"Mario Ezequiel"
+  }
+}
+
+body:multipart-form {
+  file: @file(/Volumes/Externo-SSD/Descargas/Diseño sin título (2).png)
+}

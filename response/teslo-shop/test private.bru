@@ -1,0 +1,19 @@
+meta {
+  name: test private
+  type: http
+  seq: 13
+}
+
+get {
+  url: {{url}}/auth/private
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNiNTMwYTY3LWYyM2EtNDVhOS05MzZhLTlmNGQ2NWUyZDg4OCIsImlhdCI6MTc2MjIwMjc5NiwiZXhwIjoxNzYyMjA5OTk2fQ.O-cS-LSjXlcw6iHffmZnzk55kSxQaIhztBwj_mqyzA0
+}
+
+body:multipart-form {
+  file: @file(/Volumes/Externo-SSD/Descargas/Diseño sin título (2).png)
+}

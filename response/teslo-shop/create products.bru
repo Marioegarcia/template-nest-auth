@@ -1,0 +1,29 @@
+meta {
+  name: create products
+  type: http
+  seq: 3
+}
+
+post {
+  url: {{url}}/products
+  body: json
+  auth: bearer
+}
+
+auth:bearer {
+  token: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImNiNTMwYTY3LWYyM2EtNDVhOS05MzZhLTlmNGQ2NWUyZDg4OCIsImlhdCI6MTc2MjIyMTM5MywiZXhwIjoxNzYyMjI4NTkzfQ.KuY0HB0A_qWFAx-nJ8UsxVgEgxM8ZqIT0-k9BOGTRdI
+}
+
+body:json {
+  {
+    "title" : "Fernando's shirt3",
+    "sizes": ["SM","M","L"],
+    "gender": "men",
+    "price":151.99,
+    "images": [
+      "http://image1.jpg",
+      "http://image2.jpg"
+    ]
+  
+  }
+}

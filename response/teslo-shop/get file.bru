@@ -1,0 +1,15 @@
+meta {
+  name: get file
+  type: http
+  seq: 10
+}
+
+get {
+  url: {{url}}/files/product/1657921-00-A_0_2000.jpg
+  body: multipartForm
+  auth: inherit
+}
+
+body:multipart-form {
+  file: @file(/Volumes/Externo-SSD/Descargas/Diseño sin título (2).png)
+}

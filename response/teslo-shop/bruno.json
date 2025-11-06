@@ -1,0 +1,9 @@
+{
+  "version": "1",
+  "name": "teslo-shop",
+  "type": "collection",
+  "ignore": [
+    "node_modules",
+    ".git"
+  ]
+}
